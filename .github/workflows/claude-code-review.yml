@@ -12,6 +12,8 @@ on:
 
 jobs:
   claude-review:
+    # Dependabot runs get no Actions secrets, and a review of a lockfile or version bump adds nothing.
+    if: github.actor != 'dependabot[bot]'
     # Optional: Filter by PR author
     # if: |
     #   github.event.pull_request.user.login == 'external-contributor' ||
