@@ -5,7 +5,7 @@ requests==2.33.1
 # Transitive dependencies, pinned so Dependabot can track them
 certifi==2026.10.18
 charset-normalizer==3.4.7
-idna==3.11
+idna==3.15
 Jinja2==3.1.6
 MarkupSafe==3.0.4
 packaging==26.3
