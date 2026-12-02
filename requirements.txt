@@ -1,2 +1,13 @@
-dropbox
-requests
+# Direct dependencies
+dropbox==12.2.4
+requests==2.33.1
+
+# Transitive dependencies, pinned so Dependabot can track them
+certifi==2026.2.25
+charset-normalizer==3.4.7
+idna==3.11
+Jinja2==3.1.6
+MarkupSafe==3.0.4
+packaging==26.3
+stone==3.5.5
+urllib3==2.6.3
