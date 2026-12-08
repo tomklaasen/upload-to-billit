@@ -1,6 +1,6 @@
 # Direct dependencies
 dropbox==12.2.4
-requests==2.33.1
+requests==2.34.2
 
 # Transitive dependencies, pinned so Dependabot can track them
 certifi==2026.10.18
